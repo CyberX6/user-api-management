@@ -1,0 +1,43 @@
+{
+  "compilerOptions": {
+    /* Language + Runtime */
+    "target": "ES2023",
+    "lib": ["ES2022"],
+    "module": "EsNext",
+    "moduleResolution": "Node",
+
+    /* Output */
+    "outDir": "dist",
+    "rootDir": ".",
+    "sourceMap": true,
+
+    /* Strictness */
+    "strict": true,
+    "noImplicitAny": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Interop */
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+
+    /* Path mapping */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"],
+      "@prisma/client": ["./generated/prisma"]
+    },
+
+    /* Dev ergonomics */
+    "skipLibCheck": true,
+
+    /* Type safety extras */
+    "exactOptionalPropertyTypes": true,
+    "useUnknownInCatchVariables": true,
+    "allowImportingTsExtensions": true
+  },
+  "include": ["./**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}
